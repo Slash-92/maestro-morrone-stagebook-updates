@@ -10,7 +10,7 @@ import pandas as pd
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 COINBASE = "https://api.exchange.coinbase.com/products/{product}/candles"
-GRANULARITY = {"1d": 86400, "6h": 21600, "1h": 3600}
+GRANULARITY = {"1d": 86400, "6h": 21600, "1h": 3600, "15m": 900, "5m": 300, "1m": 60}
 
 
 def csv_path(symbol: str, tf: str) -> Path:
