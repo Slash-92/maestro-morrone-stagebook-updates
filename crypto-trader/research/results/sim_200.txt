@@ -1,0 +1,39 @@
+
+=== Paniere completo (25 crypto, serve un exchange) — 200 € dal 2019-01-01 al 2026-12-05 ===
+Valore finale 3,960 €  (annuo 45.7%), minimo toccato 180 €, calo max -84.7%
+Operazioni 398 (50/anno), vincenti 37%, costi totali pagati 4,403 €
+Partendo da 200 € a inizio di ogni anno:
+  2019:  264 € (min 180 €, 42 op.)
+  2020:  597 € (min 200 €, 43 op.)
+  2021: 1405 € (min 200 €, 50 op.)
+  2022:   73 € (min  73 €, 48 op.)
+  2023:  657 € (min 191 €, 40 op.)
+  2024:  268 € (min 117 €, 62 op.)
+  2025:   63 € (min  62 €, 46 op.)
+  2026:  167 € (min 123 €, 59 op.)
+
+=== Paniere acquistabile da MetaMask su L2 (BTC, ETH, LINK, UNI, AAVE) — 200 € dal 2019-01-01 al 2026-12-05 ===
+Valore finale 1,303 €  (annuo 26.7%), minimo toccato 189 €, calo max -68.0%
+Operazioni 242 (31/anno), vincenti 38%, costi totali pagati 633 €
+Partendo da 200 € a inizio di ogni anno:
+  2019:  259 € (min 189 €, 19 op.)
+  2020:  562 € (min 200 €, 32 op.)
+  2021:  514 € (min 200 €, 30 op.)
+  2022:  105 € (min 105 €, 28 op.)
+  2023:  268 € (min 199 €, 33 op.)
+  2024:  214 € (min 173 €, 35 op.)
+  2025:  147 € (min 147 €, 28 op.)
+  2026:  211 € (min 146 €, 32 op.)
+
+=== Paniere L2 + filtro: compra solo se BTC sopra la media a 100 giorni — 200 € dal 2019-01-01 al 2026-12-05 ===
+Valore finale 2,037 €  (annuo 34.0%), minimo toccato 183 €, calo max -43.5%
+Operazioni 174 (22/anno), vincenti 43%, costi totali pagati 454 €
+Partendo da 200 € a inizio di ogni anno:
+  2019:  246 € (min 183 €, 12 op.)
+  2020:  422 € (min 200 €, 29 op.)
+  2021:  638 € (min 200 €, 24 op.)
+  2022:  144 € (min 144 €, 7 op.)
+  2023:  250 € (min 194 €, 29 op.)
+  2024:  227 € (min 183 €, 32 op.)
+  2025:  189 € (min 180 €, 23 op.)
+  2026:  240 € (min 180 €, 14 op.)
