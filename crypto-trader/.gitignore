@@ -1,0 +1,6 @@
+data/*.csv
+paper/
+__pycache__/
+.pytest_cache/
+.env
+*.key
